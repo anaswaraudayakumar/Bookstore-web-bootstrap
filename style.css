@@ -1,0 +1,33 @@
+#home{
+    background-image: url(./images/landingpage.jpg);
+    min-height: 90vh;
+    background-position: bottom center;
+    background-size: cover;
+    
+}
+
+#services img{
+    width: 100%;
+    height: 250px;
+}
+.iconcollection {
+    margin-top: 5px;
+    margin-bottom: 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon {
+    width: 60px;
+    height: 70px;
+    border-radius: 50%;
+    /* border: 1px solid; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 10px;
+}
+.brand{
+    font-size: 30px;
+}
